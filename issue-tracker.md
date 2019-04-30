@@ -21,4 +21,4 @@ this video showed me i just needed to do "sudo apt update" before the installati
 
 _Problem 2: actually connecting it_
 
-I removed the connection that didnt needed the virtual server of course.
+I removed the connection that didnt need the virtual server of course.
