@@ -48,3 +48,5 @@ s8 on the server is the private one
 rechecked `/etc/dhcp/dhcpd.conf`, IP seems to be set correctly there: `192.168.100.0`
 
 Been stuck, not sure what else to troubleshoot.
+
+swapped to this guide: https://linoxide.com/linux-how-to/install-configure-dhcp-ubuntu/
