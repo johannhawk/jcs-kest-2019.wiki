@@ -71,3 +71,5 @@ got the server back up, it is now notifying me of an error that it cant make a P
 client still cant download anything even if it think it can
 
 restarted the dhcp, its back on the "no subnet declaration for enp0s3" complaints again
+
+messed with the network management program on the server just like the client so i can have a closer look at what is happening
