@@ -1,4 +1,4 @@
-issues:
+30.4.2019
 
 ## 1-3. DHCP server/client adventure
 Desc: virtual client is not connected to the virtual server and i need to set up the DHCP
@@ -28,3 +28,5 @@ Figured out `ctrl+alt+t` gets me to the terminal faster
 `ifconfig` still works
 
 made no progress except that now the virtual client can use ifconfig just like the virtual server
+
+thought about shelving this issue and skip to 5 while Abdel was busy, but no i need to do the DHCP first before that can happen
