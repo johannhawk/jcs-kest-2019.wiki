@@ -11,4 +11,4 @@ Messed with the network settings again from virtualbox to make the client skip t
 
 Tried the apt install again, it tells me "net-tools" is not available, but is referred to by another package?
 
-changed the "apt" part of the command to "apt-get" didn't work
+changed the "apt" part of the "sudo apt install net-tools" command to "apt-get". didn't work.
