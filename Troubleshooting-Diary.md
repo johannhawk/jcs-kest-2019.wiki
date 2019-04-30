@@ -55,3 +55,7 @@ swapped to this guide when i realized the other guide was for an older ubuntu ve
 Still stumped, attempting to follow video guide this time: https://www.youtube.com/watch?v=j3wsYskgdAs
 
 rewriting all of the `/etc/dhcp/dhcpd.conf` file has yielded limited results
+
+messed with the network management in the client until i got a better picture of what was going on
+
+fixed a typo in said file, limited results are a little less limited
