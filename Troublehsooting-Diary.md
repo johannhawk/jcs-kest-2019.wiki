@@ -41,3 +41,8 @@ Dont think i have to make anything static from here on
 
 been trying to follow this: https://www.tecmint.com/install-dhcp-server-in-ubuntu-debian/
 
+did the server and client file tinkering right this time interface should be on enp0s8 or enp0s3
+
+s8 on the server is the private one
+
+rechecked `/etc/dhcp/dhcpd.conf`, IP seems to be set correctly there: `192.168.100.0`
