@@ -53,3 +53,5 @@ Been stuck, not sure what else to troubleshoot.
 swapped to this guide when i realized the other guide was for an older ubuntu version: https://linoxide.com/linux-how-to/install-configure-dhcp-ubuntu/
 
 Still stumped, attempting to follow video guide this time: https://www.youtube.com/watch?v=j3wsYskgdAs
+
+rewriting all of the `/etc/dhcp/dhcpd.conf` file has yielded limited results
