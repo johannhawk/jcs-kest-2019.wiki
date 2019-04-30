@@ -17,5 +17,4 @@ Tried the apt install again, it tells me "net-tools" is not available, but is re
 changed the "apt" part of the "sudo apt install net-tools" command to "apt-get". didn't work.
 
 https://www.youtube.com/watch?v=j7WfyMrj6UM
-
 this video showed me i just needed to do "sudo apt update" before the installation
