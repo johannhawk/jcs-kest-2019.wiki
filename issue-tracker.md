@@ -1,9 +1,9 @@
 issues:
 
-#### DHCP server/client adventure
-__Desc: virtual client is not connected to the virtual server and i need to set up the DHCP__
+## DHCP server/client adventure
+Desc: virtual client is not connected to the virtual server and i need to set up the DHCP
 
-_Problem 1: ifconfig_
+### Problem 1: ifconfig
 Abdel wants me to do "ifconfig" so i can start connecting the client to the server
 
 problem is that the client needs to install "net-tools" with "apt install" but i need a connection to do that but i dont have a connection to the server so i can not do that.
@@ -19,6 +19,6 @@ changed the "apt" part of the "sudo apt install net-tools" command to "apt-get".
 https://www.youtube.com/watch?v=j7WfyMrj6UM
 this video showed me i just needed to do "sudo apt update" before the installation
 
-_Problem 2: actually connecting it_
+### Problem 2: actually connecting it
 
 I removed the connection that didnt need the virtual server of course.
