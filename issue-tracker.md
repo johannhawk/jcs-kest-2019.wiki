@@ -5,3 +5,7 @@ Abdel wants me to do "ifconfig" so i can start connecting the client to the serv
 problem is that the client needs to install "net-tools" with "apt install" but i need a connection to do that but i dont have a connection to the server so i can not do that.
 
 First i tried to do the apt config, then got instructed to mess with the network settings from virtualbox, then i was told to do the apt config again without a connection.
+
+Messed with the network settings again from virtualbox to make the client skip the server to get a net connection.
+
+Tried the apt install again, it tells me "net-tools" is not available, but is referred to by another package?
