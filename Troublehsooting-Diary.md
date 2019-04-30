@@ -4,7 +4,7 @@ issues:
 Desc: virtual client is not connected to the virtual server and i need to set up the DHCP
 
 ### Problem 1: ifconfig
-Abdel wants me to do "ifconfig" so i can start connecting the client to the server
+Abdel wants me to do `ifconfig` so i can start connecting the client to the server
 
 problem is that the client needs to install "net-tools" with "apt install" but i need a connection to do that but i dont have a connection to the server so i can not do that.
 
@@ -14,10 +14,10 @@ Messed with the network settings again from virtualbox to make the client skip t
 
 Tried the apt install again, it tells me "net-tools" is not available, but is referred to by another package?
 
-changed the "apt" part of the "sudo apt install net-tools" command to "apt-get". didn't work.
+changed the "apt" part of the `sudo apt install net-tools` command to "apt-get". didn't work.
 
 https://www.youtube.com/watch?v=j7WfyMrj6UM
-this video showed me i just needed to do "sudo apt update" before the installation
+this video showed me i just needed to do `sudo apt update` before the installation
 
 ### Problem 2: actually connecting it
 
@@ -25,6 +25,6 @@ I removed the connection that didnt need the virtual server of course.
 
 Figured out `ctrl+alt+t` gets me to the terminal faster
 
-"ifconfig" still works
+`ifconfig` still works
 
 made no progress except that now the virtual client can use ifconfig just like the virtual server
