@@ -26,3 +26,5 @@ I removed the connection that didnt need the virtual server of course.
 Figured out "ctrl+alt+t" gets me to the terminal faster
 
 "ifconfig" still works
+
+made no progress except that now the virtual client can use ifconfig just like the virtual server
