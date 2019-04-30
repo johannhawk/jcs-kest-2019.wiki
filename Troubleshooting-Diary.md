@@ -46,3 +46,5 @@ did the server and client file tinkering right this time interface should be on 
 s8 on the server is the private one
 
 rechecked `/etc/dhcp/dhcpd.conf`, IP seems to be set correctly there: `192.168.100.0`
+
+Been stuck, not sure what else to troubleshoot.
