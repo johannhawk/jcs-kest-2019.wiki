@@ -23,7 +23,7 @@ this video showed me i just needed to do "sudo apt update" before the installati
 
 I removed the connection that didnt need the virtual server of course.
 
-Figured out "ctrl+alt+t" gets me to the terminal faster
+Figured out `ctrl+alt+t` gets me to the terminal faster
 
 "ifconfig" still works
 
