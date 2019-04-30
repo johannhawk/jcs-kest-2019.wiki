@@ -73,3 +73,5 @@ client still cant download anything even if it think it can
 restarted the dhcp, its back on the "no subnet declaration for enp0s3" complaints again
 
 messed with the network management program on the server just like the client so i can have a closer look at what is happening
+
+tried to add enp0s3 to the ipv4 list in `/etc/default/isc-dhcp-server` didnt work so i changed it back to just having enp0s8
