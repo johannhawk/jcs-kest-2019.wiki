@@ -10,3 +10,5 @@ First i tried to do the apt config, then got instructed to mess with the network
 Messed with the network settings again from virtualbox to make the client skip the server to get a net connection.
 
 Tried the apt install again, it tells me "net-tools" is not available, but is referred to by another package?
+
+changed "apt" to "apt-get" didn't work
