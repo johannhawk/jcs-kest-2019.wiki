@@ -1,5 +1,4 @@
-30.4.2019
-***
+# 30.4.2019
 
 
 ## 3. DHCP server/client adventure
