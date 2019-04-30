@@ -1,4 +1,6 @@
 30.4.2019
+***
+
 
 ## 3. DHCP server/client adventure
 Desc: virtual client is not connected to the virtual server and i need to set up the DHCP
