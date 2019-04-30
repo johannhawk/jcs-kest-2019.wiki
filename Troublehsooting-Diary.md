@@ -32,3 +32,5 @@ made no progress except that now the virtual client can use ifconfig just like t
 thought about shelving this issue and skip to 5 while Abdel was busy, but no i need to do the DHCP first before that can happen
 
 trying to tinker with the `/etc/network/interfaces` file and rebooting the client
+
+didn't work, probably need to figure out how `ifconfig` helps me troubleshoot this _again_
