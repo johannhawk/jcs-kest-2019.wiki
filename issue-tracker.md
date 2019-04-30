@@ -1,7 +1,8 @@
 issues:
 
 #### DHCP server/client adventure
-Problem: virtual client is not connected to the virtual server and i need to set up the DHCP
+__Problem: virtual client is not connected to the virtual server and i need to set up the DHCP__
+
 
 Abdel wants me to do "ifconfig" so i can start connecting the client to the server
 
