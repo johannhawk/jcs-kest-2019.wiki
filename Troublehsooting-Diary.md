@@ -30,3 +30,5 @@ Figured out `ctrl+alt+t` gets me to the terminal faster
 made no progress except that now the virtual client can use ifconfig just like the virtual server
 
 thought about shelving this issue and skip to 5 while Abdel was busy, but no i need to do the DHCP first before that can happen
+
+messing with the `/etc/network/interfaces` file
