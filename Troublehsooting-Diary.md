@@ -33,4 +33,6 @@ thought about shelving this issue and skip to 5 while Abdel was busy, but no i n
 
 trying to tinker with the `/etc/network/interfaces` file and rebooting the client
 
-didn't work, probably need to figure out how `ifconfig` helps me troubleshoot this _again_
+didn't work, probably need to figure out if i missed anything obscure in `ifconfig` that helps me troubleshoot this
+
+tinkering with the `/etc/default/isc-dhcp-server` in the server
