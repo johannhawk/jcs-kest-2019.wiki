@@ -61,3 +61,5 @@ messed with the network management in the client until i got a better picture of
 fixed a typo in said file, limited results are a little less limited
 
 i think the client thinks that its connected to the net but there is no data flowing in
+
+made the routers IP match the broadcast-address, now the client thinks even harder that it is connected so i must be getting closer
