@@ -59,3 +59,5 @@ rewriting all of the `/etc/dhcp/dhcpd.conf` file has yielded limited results
 messed with the network management in the client until i got a better picture of what was going on
 
 fixed a typo in said file, limited results are a little less limited
+
+i think the client thinks that its connected to the net but there is no data flowing in
