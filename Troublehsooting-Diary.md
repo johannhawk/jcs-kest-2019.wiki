@@ -36,3 +36,8 @@ trying to tinker with the `/etc/network/interfaces` file and rebooting the clien
 didn't work, probably need to figure out if i missed anything obscure in `ifconfig` that helps me troubleshoot this
 
 tinkering with the `/etc/default/isc-dhcp-server` in the server
+
+Dont think i have to make anything static from here on
+
+been trying to follow this: https://www.tecmint.com/install-dhcp-server-in-ubuntu-debian/
+
