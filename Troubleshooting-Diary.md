@@ -65,3 +65,5 @@ i think the client thinks that its connected to the net but there is no data flo
 made the routers IP match the broadcast-address, now the client thinks even harder that it is connected so i must be getting closer
 
 somehow managed to crash the virtual machines unlike all the other times i kept getting an error over subnet declarations on the server
+
+got the server back up, it is now notifying me of an error that it cant make a PID file, did i find a real bug?
