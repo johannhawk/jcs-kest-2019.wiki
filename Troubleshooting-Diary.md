@@ -77,3 +77,5 @@ messed with the network management program on the server just like the client so
 tried to add enp0s3 to the ipv4 list in `/etc/default/isc-dhcp-server` didnt work even after restarting so i changed it back to just having enp0s8
 
 Swapped enp0s8 with enp0s3 in the file, the error message did not change, changed it back afterwards
+
+checked the server service status again, no error message but there is only DHCPREQUESTS and DHCPACKs
