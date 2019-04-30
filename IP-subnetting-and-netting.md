@@ -15,3 +15,4 @@ on `/etc/hosts`
 192.168.100.1 server1.johanncs.local server1
 
 i think the 127 is the public one, unsure
+
