@@ -102,7 +102,7 @@ trying to find where this wild `127.0.0.53` is hiding
 
 found in /etc/resolv.conf
 
-nslookup in client still shows the `.53`, still cant find the server either
+nslookup in client still shows the `.53`, nslookup still cant find the server either
 
 uncommented the dns in /etc/network/interfaces, did not work, might have made things worse so i undid that
 
