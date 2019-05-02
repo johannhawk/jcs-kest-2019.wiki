@@ -89,3 +89,5 @@ apparently i did things right
 trying this guide first https://www.linuxtechi.com/install-configure-bind-9-dns-server-ubuntu-debian/
 
 was informed i dont need reverse lookups
+
+told to put the loopback IP in the file, i will try to put it where i think it should go in the file
