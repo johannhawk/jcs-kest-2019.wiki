@@ -101,3 +101,5 @@ doing the dig command on the server yielded no errors
 trying to find where this wild `127.0.0.53` is hiding
 
 found in /etc/resolv.conf
+
+nslookup in client still shows the .53, cant finder the server either
