@@ -79,3 +79,11 @@ tried to add enp0s3 to the ipv4 list in `/etc/default/isc-dhcp-server` didnt wor
 Swapped enp0s8 with enp0s3 in the file, the error message did not change, changed it back afterwards
 
 checked the server service status again, no error message but there is only DHCPREQUESTS and DHCPACKs
+
+# 2.5.2019
+
+apparently i did things right
+
+## 4. DNS server
+
+trying this guide first https://www.linuxtechi.com/install-configure-bind-9-dns-server-ubuntu-debian/
