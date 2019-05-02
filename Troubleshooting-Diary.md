@@ -99,3 +99,5 @@ swapped the @ in front of the ip with primary, didnt work but i got error id 524
 doing the dig command on the server yielded no errors
 
 trying to find where this wild `127.0.0.53` is hiding
+
+found in /etc/resolv.conf
