@@ -92,4 +92,10 @@ was informed i dont need reverse lookups
 
 told to put the loopback IP `127.0.0.1` in the forward lookup file file, i will try to put it where i think it should go in the file
 
-got a SERVFAIL status instead of no response this time
+got a SERVFAIL status with error id 62976 instead of no response this time
+
+swapped the @ in front of the ip with primary, didnt work but i got error id 52423 instead
+
+doing the dig command on the server yielded no errors
+
+trying to find where this wild `127.0.0.53` is hiding
