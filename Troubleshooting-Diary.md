@@ -90,4 +90,6 @@ trying this guide first https://www.linuxtechi.com/install-configure-bind-9-dns-
 
 was informed i dont need reverse lookups
 
-told to put the loopback IP `127.0.0.1` in the file, i will try to put it where i think it should go in the file
+told to put the loopback IP `127.0.0.1` in the forward lookup file file, i will try to put it where i think it should go in the file
+
+got a SERVFAIL status instead of no response this time
