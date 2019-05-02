@@ -107,3 +107,5 @@ nslookup in client still shows the `.53`, nslookup still cant find the server ei
 uncommented the dns in /etc/network/interfaces, did not work, might have made things worse so i undid that
 
 some IP corrections in /etc/dhcp/dhcpd.conf, didnt seem to do anything to help
+
+tried to find where the nslookup is getting its numbers from, looks like i had to change the resolv.conf file in the client not the server
