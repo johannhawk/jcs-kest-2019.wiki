@@ -137,3 +137,5 @@ checked `/etc/dhcp/dhcpd.conf` the IPs look fine there too
 running a tail -f /var/log/syslog for troubleshooting reasons
 
 pinging google from the client doesn´t work. Tried apt-get but it failed right after the initial startup percentages.
+
+retracing my steps through https://linoxide.com/linux-how-to/install-configure-dhcp-ubuntu/
