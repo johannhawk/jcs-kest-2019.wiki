@@ -122,4 +122,7 @@ told to change the `/etc/resolv.conf` again then got handed a new guide https://
 
 DHCP started messing up and giving a ipv6 number, no idea where to check first to fix it since there were a lot of steps that could have gone wrong and it did just work fine earlier
 
-a problem i have noticed throughout this schoolyear is that even if i do something right i am still very uncertain that i did it right and something like this DHCP issue is exactly why i have this behavior
+a problem i have noticed throughout this schoolyear is that even if i do something right i am still very uncertain that i did it right and something like this DHCP issue is exactly why i have this behavior. Then there's the potential issue of focusing on these things so much i forget to do the basics but i havent forgotten to do those yet.
+
+checked `/etc/network/interfaces` on the server, don't see anything wrong here.
+
