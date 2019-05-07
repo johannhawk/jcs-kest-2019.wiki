@@ -135,3 +135,5 @@ checking `/etc/default/isc-dhcp-server` on the server, it's still on IPV4 just h
 checked `/etc/dhcp/dhcpd.conf` the IPs look fine there too
 
 running a tail -f /var/log/syslog for troubleshooting reasons
+
+pinging google from the client doesn´t work. Tried apt-get and got partial but failed results.
