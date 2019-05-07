@@ -121,3 +121,5 @@ did the dig and nslookup commands again, the dig command returns a failure inste
 told to change the `/etc/resolv.conf` again then got handed a new guide https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-ubuntu-18-04
 
 DHCP started messing up and giving a ipv6 number, no idea where to check first to fix it since there were a lot of steps that could have gone wrong and it did just work fine earlier
+
+a problem i have noticed throughout this schoolyear is that even if i do something right i am still very uncertain that i did it right and something like this DHCP issue is exactly why i have this behavior
