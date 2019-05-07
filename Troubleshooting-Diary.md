@@ -111,3 +111,7 @@ some IP corrections in /etc/dhcp/dhcpd.conf, didnt seem to do anything to help
 tried to find where the nslookup is getting its numbers from, looks like i had to change the `/etc/resolv.conf` file in the client not the server. the `.53` is finally eliminated
 
 now i am getting connection timeouts on both the nslookup and the dig command on the client
+
+# 7.5.2019
+
+been looking at relevant videos but i can't prove i watched these videos or i can do the other steps until i get over this DNS server hurdle
