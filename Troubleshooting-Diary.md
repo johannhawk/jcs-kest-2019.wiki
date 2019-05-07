@@ -126,4 +126,4 @@ a problem i have noticed throughout this schoolyear is that even if i do somethi
 
 checked `/etc/network/interfaces` on the server, don't see anything wrong here.
 
-restarting the networking on the client
+restarted the networking on the client a few times, each time the inet for enp0s3 kept getting different ipv6 numbers
