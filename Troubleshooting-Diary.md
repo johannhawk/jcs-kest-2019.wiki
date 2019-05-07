@@ -149,3 +149,6 @@ some more configurations of `/etc/dhcp/dhcpd.conf` later we are now getting a ip
 time to test the DNS
 
 `nslookup server1.johanncs.local` and `dig server1.johanncs.local` don't return anything successful
+
+back to using this guide
+https://www.linuxtechi.com/install-configure-bind-9-dns-server-ubuntu-debian/
