@@ -139,3 +139,9 @@ running a tail -f /var/log/syslog for troubleshooting reasons
 pinging google from the client doesn´t work. Tried apt-get but it failed right after the initial startup percentages.
 
 retracing my steps through https://linoxide.com/linux-how-to/install-configure-dhcp-ubuntu/
+
+not sure if it is needed for an internal subnet but i more thoroughly went through
+
+This was used https://www.tecmint.com/install-dhcp-server-in-ubuntu-debian/
+
+some more configurations of `/etc/dhcp/dhcpd.conf` later we are now getting a ipv4 number to the client from the DNS instead of ipv6
