@@ -119,3 +119,5 @@ been looking at relevant videos but i can't prove i watched these videos or i ca
 did the dig and nslookup commands again, the dig command returns a failure instead of a timeout this time but the nslookup stays the same
 
 told to change the `/etc/resolv.conf` again then got handed a new guide https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-ubuntu-18-04
+
+DHCP started messing up and giving a ipv6 number, no idea where to check first to fix it since there were a lot of steps that could have gone wrong and it did just work fine earlier
