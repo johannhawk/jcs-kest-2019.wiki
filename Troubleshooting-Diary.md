@@ -155,4 +155,4 @@ https://www.linuxtechi.com/install-configure-bind-9-dns-server-ubuntu-debian/
 
 the DHCP gave the client an IP with a `.2` at the end of it, adjusted the `/etc/bind/named.conf.options` in the server accordingly
 
-refilling out `/etc/bind/foward.johanncs.local` for forward lookups, the mail server, hostname record, cname records are not necessary, at least right now
+refilling out `/etc/bind/foward.johanncs.local` for forward lookups. The info for the mail server, hostname record, cname records are not necessary in that file, at least right now
