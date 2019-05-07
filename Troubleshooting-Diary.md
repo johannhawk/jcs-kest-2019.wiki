@@ -131,3 +131,5 @@ restarted the networking on the client a few times, each time the inet for enp0s
 restarted the DHCP server on the server computer, nothing new happened with the problem
 
 checking `/etc/default/isc-dhcp-server` on the server, it's still on IPV4 just how i left it
+
+checked `/etc/dhcp/dhcpd.conf` the IPs look fine there too
