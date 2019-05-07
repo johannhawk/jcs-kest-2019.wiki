@@ -144,4 +144,6 @@ not sure if it is needed for an internal subnet but i more thoroughly went throu
 
 This was used https://www.tecmint.com/install-dhcp-server-in-ubuntu-debian/
 
-some more configurations of `/etc/dhcp/dhcpd.conf` later we are now getting a ipv4 number to the client from the DNS instead of ipv6. The client can ping google.com as well
+some more configurations of `/etc/dhcp/dhcpd.conf` later we are now getting a ipv4 number to the client from the DHCP instead of ipv6. The client can ping google.com as well
+
+time to test the DNS
