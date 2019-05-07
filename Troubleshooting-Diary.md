@@ -128,4 +128,4 @@ checked `/etc/network/interfaces` on the server, don't see anything wrong here.
 
 restarted the networking on the client a few times, each time the inet for enp0s3 kept getting different ipv6 numbers
 
-restarted the DHCP server on the server computer
+restarted the DHCP server on the server computer, nothing new happened with the problem
