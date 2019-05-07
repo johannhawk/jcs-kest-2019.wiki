@@ -115,3 +115,5 @@ now i am getting connection timeouts on both the nslookup and the dig command on
 # 7.5.2019
 
 been looking at relevant videos but i can't prove i watched these videos or i can do the other steps until i get over this DNS server hurdle. I can't work from home otherwise as well.
+
+did the dig and nslookup commands again, the dig command returns a failure instead of a timeout this time but the nslookup stays the same
