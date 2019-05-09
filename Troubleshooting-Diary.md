@@ -204,6 +204,7 @@ used nslookup on `primary.johanncs.local` it doesn't complain about anything so 
 IT
 * Alexander Ragnarsson = AleRag
 * Andrea Klara Hauksdóttir = AndHau
+
 Management
 * Guðmundur Steindórsson = GudSte
 * Halldór V. Jónsson = HalJon
