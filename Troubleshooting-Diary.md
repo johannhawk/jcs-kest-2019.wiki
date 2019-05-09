@@ -220,7 +220,7 @@ Starting with the IT group
 
 immediately ran into issues, `Please enter a username matching regular expressions configured via the NAME_REGEX[_SYSTEM] configuration variable. Use the '--force-nadename' option to relax this check or reconfigure NAME_REGEX`
 
-Ran into the same issue  when trying to add a user, these guides mention nothing about a REGEX either https://linuxhint.com/ubuntu-user-management/ https://www.w3resource.com/linux-system-administration/user-management.php 
+Ran into the same issue  when trying to add a user, this guide mentions nothing about a REGEX either https://linuxhint.com/ubuntu-user-management/ 
 
 Abdel showed me that i can use useradd instead of adduser which is funny because it's just simply the words being swapped
 
@@ -236,3 +236,15 @@ done adding all the groups and users
 ## 6 Install/Configure Samba and create network share folder
 
 ### Samba
+
+apt-get samba, "Samba NMB Daemon" is active
+
+gave Samba firewall permission
+
+making a backup like so: `sudo cp /etc/samba/smb.conf{,.backup}`, the other backups i have made so far are just copies put into files that are abbreviations of the original 
+
+turns out i probably dont need the edit that file right now but this is a better way of making backups i think
+
+using this guide https://linuxize.com/post/how-to-install-and-configure-samba-on-ubuntu-18-04/
+
+i will skip the "creating samba users and directory structure" part since it doesnt seem to be relevant to making share folders
