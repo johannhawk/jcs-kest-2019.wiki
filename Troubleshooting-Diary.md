@@ -248,3 +248,21 @@ turns out i probably dont need the edit that file right now but this is a better
 using this guide https://linuxize.com/post/how-to-install-and-configure-samba-on-ubuntu-18-04/
 
 i will skip the "creating samba users and directory structure" part since it doesnt seem to be relevant to making share folders
+
+having trouble finding where i should put the configurations in that file i wasnt going to edit immediately
+
+ill put it inbetween "# windows clients" and "# profile directory"
+
+the guide doesnt give me what i exactly need but i think i can guess what i should write
+
+giving the management and IT a samba share grouping of [sysman] and the rest of them be [users]
+
+found samba documentation https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html
+
+before i leave the classroom i will note i have only added this:
+```[sysman]
+  browseable = yes
+  path = /home/share
+  read only = no
+  valid users = johanncs @IT @Management
+```
