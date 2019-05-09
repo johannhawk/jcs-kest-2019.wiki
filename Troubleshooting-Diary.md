@@ -173,3 +173,5 @@ fixing up both the forward and reverse files a bit more. i missed a line near th
 made sure to include specific dots too
 
 bind9 continues to fail to be active, similar errors
+
+trying to mess with the `named.conf.options`, those actually have brackets
