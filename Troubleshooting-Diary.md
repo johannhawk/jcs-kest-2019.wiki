@@ -160,3 +160,16 @@ refilling out `/etc/bind/foward.johanncs.local` for forward lookups. I think the
 # 9.5.2019
 
 continuing to follow the guide from the reverse lookup part of it
+
+similarly sparsely set up as the forward lookup as in not including the mail server and such.
+
+restarting bind9, then checked status and it failed, i think it is complaining about a misplaced bracket
+
+redoing the forward lookup file
+
+checked bind9 status again, slightly different error messages
+
+fixing up both the forward and reverse files a bit more. i missed a line near the top.
+made sure to include specific dots too
+
+bind9 continues to fail to be active, similar errors
