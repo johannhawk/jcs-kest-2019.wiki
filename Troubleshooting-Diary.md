@@ -181,3 +181,5 @@ doing that made me understand the nature of the errors better and where to corre
 managed to lower the amount of errors
 
 commented out a redundant line, now all i need to do is add a missing `;`
+
+commented out `allow-recursion { trusted };`, already have a `recursion yes;`
