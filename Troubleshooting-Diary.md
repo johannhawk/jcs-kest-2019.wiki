@@ -218,3 +218,15 @@ Etc.
 
 Starting with the IT group
 
+immediately ran into issues, `Please enter a username matching regular expressions configured via the NAME_REGEX[_SYSTEM] configuration variable. Use the '--force-nadename' option to relax this check or reconfigure NAME_REGEX`
+
+Ran into the same issue  when trying to add a user, these guides mention nothing about a REGEX either https://linuxhint.com/ubuntu-user-management/ https://www.w3resource.com/linux-system-administration/user-management.php 
+
+Abdel showed me that i can use useradd instead of adduser which is funny because it's just simply the words being swapped
+
+Same thing for groups, just swap the words
+
+this command is for checking group members:
+`$ cat /etc/group | cut --delimiter=: --fields=1,4 | grep GROUPNAME`
+
+`echo ~username` to find user directories to make sure they are in the right place
