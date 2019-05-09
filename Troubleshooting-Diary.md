@@ -184,6 +184,31 @@ commented out a redundant line, now all i need to do is add a missing `;`
 
 commented out `allow-recursion { trusted };`, already have a `recursion yes;`
 
-it seems to be running just fine now
+it seems to be running just fine now, no shutdowns or exits or anything like that
 
 testing the dig and nslookup on the client, tests failed
+
+i should've just used "named-checkconf" as shown in the guide to find the errors instead of using the error log, oh well.
+
+"named-checkzone" in the guide worked without issues
+
+adjusting the `/etc/resolv.conf`  files in the client machine
+
+tries the dig command again on the client machine but on `primary.johanncs.local` got a similar result but it's returning some of the details i put in the server machine so i would call that good progress but i don't think i am done
+
+used nslookup on `primary.johanncs.local` it doesn't complain about anything so i think i am done here with this
+
+## 5. Create group and user accounts.
+
+4 groups with names and usernames
+* IT
+Alexander Ragnarsson = AleRag
+Andrea Klara Hauksdóttir = AndHau
+* Management
+Guðmundur Steindórsson = GudSte
+Halldór V. Jónsson = HalJon
+Harpa Hjaltested = HarHja
+* Accounting
+
+* Manufacturing
+
