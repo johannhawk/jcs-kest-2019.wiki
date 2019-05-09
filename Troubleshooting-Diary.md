@@ -114,7 +114,7 @@ now i am getting connection timeouts on both the nslookup and the dig command on
 
 # 7.5.2019
 
-been looking at relevant videos but i can't prove i watched these videos or i can do the other steps until i get over this DNS server hurdle. I can't work from home otherwise as well.
+been looking at relevant videos but i have to prove i know how to do things but i need to get past this DNS hurdle first
 
 did the dig and nslookup commands again, the dig command returns a failure instead of a timeout this time but the nslookup stays the same
 
@@ -155,4 +155,8 @@ https://www.linuxtechi.com/install-configure-bind-9-dns-server-ubuntu-debian/
 
 the DHCP gave the client an IP with a `.2` at the end of it, adjusted the `/etc/bind/named.conf.options` in the server accordingly
 
-refilling out `/etc/bind/foward.johanncs.local` for forward lookups. The info for the mail server, hostname record, cname records are not necessary in that file, at least right now
+refilling out `/etc/bind/foward.johanncs.local` for forward lookups. I think the info for the mail server, hostname record, cname records are not necessary in that file, at least right now
+
+# 9.5.2019
+
+continuing to follow the guide from the reverse lookup part of it
