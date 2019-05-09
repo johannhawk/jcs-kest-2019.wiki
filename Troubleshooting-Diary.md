@@ -201,14 +201,14 @@ used nslookup on `primary.johanncs.local` it doesn't complain about anything so 
 ## 5. Create group and user accounts.
 
 4 groups with names and usernames
-* IT
-Alexander Ragnarsson = AleRag
-Andrea Klara Hauksdóttir = AndHau
-* Management
-Guðmundur Steindórsson = GudSte
-Halldór V. Jónsson = HalJon
-Harpa Hjaltested = HarHja
-* Accounting
+IT
+* Alexander Ragnarsson = AleRag
+* Andrea Klara Hauksdóttir = AndHau
+Management
+* Guðmundur Steindórsson = GudSte
+* Halldór V. Jónsson = HalJon
+* Harpa Hjaltested = HarHja
+Accounting
 
-* Manufacturing
+Manufacturing
 
