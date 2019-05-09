@@ -179,3 +179,5 @@ trying to mess with the `named.conf.options`, those actually have brackets
 doing that made me understand the nature of the errors better and where to correct them
 
 managed to lower the amount of errors
+
+commented out a redundant line, now all i need to do is add a missing `;`
