@@ -201,6 +201,7 @@ used nslookup on `primary.johanncs.local` it doesn't complain about anything so 
 ## 5. Create group and user accounts.
 
 4 groups with names and usernames
+
 IT
 * Alexander Ragnarsson = AleRag
 * Andrea Klara Hauksdóttir = AndHau
@@ -212,4 +213,8 @@ Management
 Accounting
 
 Manufacturing
+
+Etc.
+
+Starting with the IT group
 
