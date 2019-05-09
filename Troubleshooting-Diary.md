@@ -230,3 +230,9 @@ this command is for checking group members:
 `$ cat /etc/group | cut --delimiter=: --fields=1,4 | grep GROUPNAME`
 
 `echo ~username` to find user directories to make sure they are in the right place
+
+done adding all the groups and users
+
+## 6 Install/Configure Samba and create network share folder
+
+### Samba
