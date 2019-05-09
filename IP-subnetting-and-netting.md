@@ -17,4 +17,4 @@ on `/etc/hosts`
 i think the 127 is the public one
 
 
-dns: 192.168.100.1 ??
+dns: 192.168.100.1
