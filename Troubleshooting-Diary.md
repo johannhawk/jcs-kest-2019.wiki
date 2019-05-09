@@ -175,3 +175,7 @@ made sure to include specific dots too
 bind9 continues to fail to be active, similar errors
 
 trying to mess with the `named.conf.options`, those actually have brackets
+
+doing that made me understand the nature of the errors better and where to correct them
+
+managed to lower the amount of errors
