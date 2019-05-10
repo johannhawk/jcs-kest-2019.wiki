@@ -280,4 +280,6 @@ starting to make the [users] now, most important thing here is to set `ready onl
 
 going to work on turning in the project now.
 
+here is a link to the config codes
+
 [https://github.com/johannhawk/jcs-kest-2019/wiki/Configuration-codes](https://github.com/johannhawk/jcs-kest-2019/wiki/Configuration-codes)
