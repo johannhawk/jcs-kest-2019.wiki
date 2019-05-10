@@ -266,3 +266,14 @@ before i leave the classroom i will note i have only added this:
   read only = no
   valid users = johanncs @IT @Management
 ```
+
+# 10.5.2019
+
+starting to make the [users] now, most important thing here is to set `ready only = yes`
+
+```[users]
+  browseable = yes
+  path = /home/share
+  read only = yes
+  valid users = johanncs @Accounting @Manufacturing
+```
