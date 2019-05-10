@@ -269,7 +269,7 @@ before i leave the classroom i will note i have only added this:
 
 # 10.5.2019
 
-starting to make the [users] now, most important thing here is to set `ready only = yes`
+starting to make the [users] now, most important thing here is to set `ready only = yes` so they only have read permissions
 
 ```[users]
   browseable = yes
@@ -277,3 +277,5 @@ starting to make the [users] now, most important thing here is to set `ready onl
   read only = yes
   valid users = johanncs @Accounting @Manufacturing
 ```
+
+going to work on turning in the project now.
