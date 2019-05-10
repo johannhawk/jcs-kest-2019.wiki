@@ -19,14 +19,21 @@ broadcast 192.168.100.63
 
 the `/etc/default/isc-dhcp-server` only has `INTERFACESv4=enp0s8` uncommented
 
-nevermind im just going to directly upload the files to github now and just write the client files here instead
+nevermind im just going to directly upload the files to github now and just write the client and samba files here instead
 
-actually. Getting an internet connection through the server is too slow, im just going to keep writing or use screenshots
+actually. Getting an internet connection through the server is too slow so im going to use screenshots instead
 
 screenshotted `/etc/dhcp/dhcpd.conf`
 
+### 4. DNS
 
+screenshotted `/etc/resolv.conf` on the server
 
+the client file has `search johanncs.local` and `nameserver 192.168.100.1` written
+
+screenshotted the forward and reverse bind9 DNS files
+
+screenshotted `/etc/bind/named.conf.options`
 
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
