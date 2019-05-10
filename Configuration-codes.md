@@ -21,6 +21,11 @@ the `/etc/default/isc-dhcp-server` only has `INTERFACESv4=enp0s8` uncommented
 
 nevermind im just going to directly upload the files to github now and just write the client files here instead
 
+actually. Getting an internet connection through the server is too slow, im just going to keep writing or use screenshots
+
+screenshotted `/etc/dhcp/dhcpd.conf`
+
+
 
 
 ### 6. samba
