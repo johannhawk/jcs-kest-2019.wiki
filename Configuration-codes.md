@@ -17,6 +17,9 @@ broadcast 192.168.100.63
 # dns-nameservers 192.168.0.1
 ```
 
+the `/etc/default/isc-dhcp-server` only has `INTERFACESv4=enp0s8` uncommented
+
+
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
 
@@ -33,3 +36,5 @@ inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
   read only = yes
   valid users = johanncs @Accounting @Manufacturing
 ```
+
+nevermind im just going to directly upload the files to github now
