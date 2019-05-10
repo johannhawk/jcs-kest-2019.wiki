@@ -1,3 +1,6 @@
+### 3. DHCP
+
+
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
 
