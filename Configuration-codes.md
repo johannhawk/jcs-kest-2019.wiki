@@ -19,6 +19,9 @@ broadcast 192.168.100.63
 
 the `/etc/default/isc-dhcp-server` only has `INTERFACESv4=enp0s8` uncommented
 
+nevermind im just going to directly upload the files to github now and just write the client files here instead
+
+
 
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
@@ -37,4 +40,3 @@ inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
   valid users = johanncs @Accounting @Manufacturing
 ```
 
-nevermind im just going to directly upload the files to github now
