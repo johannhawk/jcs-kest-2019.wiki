@@ -1,7 +1,8 @@
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
 
-```[sysman]
+```
+[sysman]
   browseable = yes
   path = /home/share
   read only = no
