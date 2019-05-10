@@ -1,5 +1,21 @@
 ### 3. DHCP
+`/etc/network/interfaces`
 
+```
+# interfaces(5) file used by ifup(8) and ifdown(8)
+auto lo
+iface lo inet loopback
+
+# The primary network interface
+auto enp0s8
+iface enp0s8 inet static
+address 192.168.100.1
+netmask 255.255.255.192
+network 192.168.100.0
+broadcast 192.168.100.63
+# gateway 192.168.100.2
+# dns-nameservers 192.168.0.1
+```
 
 ### 6. samba
 inbetween "# windows clients" and "# profile directory" in `/etc/samba/smb.conf`
